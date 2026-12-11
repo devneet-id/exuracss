@@ -3,6 +3,8 @@
 **Exura.css** is a semantic-first CSS framework: you style with **attributes**, not long class names.
 Part of the **Exura series** — the power of a modern CSS framework in a single, super-light stylesheet.
 
+> **Lore:** docs and how to work on Exura — [realms/exura](https://github.com/devneet-id/lore/tree/main/realms/exura) · members: [LAWS.md](https://github.com/devneet-id/lore/blob/main/LAWS.md)
+
 ```html
 <button button="primary">Save</button>
 ```
