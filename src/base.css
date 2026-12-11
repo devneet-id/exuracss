@@ -88,10 +88,6 @@ s, del {
   color: var(--color-default);
 }
 
-strong, em {
-  color: #dc3b3b;
-}
-
 q {
   display: inline;
   color: var(--color-default);
