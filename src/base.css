@@ -10,8 +10,15 @@ html {
 * {
   color: inherit;
   box-sizing: border-box;
-  transition: all .05s ease-in-out;
   overflow: visible;
+}
+
+/* transitions only where they help, only on what changes */
+a, button, [button], input, select, textarea, [card] {
+  transition: color .15s, background-color .15s, border-color .15s, box-shadow .15s;
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
 }
 
 body {
